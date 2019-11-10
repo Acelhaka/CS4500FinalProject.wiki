@@ -10,5 +10,7 @@ TODOs are not complete until they are *tested* on a working version of the main 
 ## Caleb
    + [ ] Write and test an algorithm for the character to transition from one  
 
-## Patrick and Cameron
+## Patrick 
+   + [ ] Write and test code algorithm that will place the nodes of the tree in correct locations automatically
+## Cameron
    + [ ] Write and test code algorithm that will place the nodes of the tree in correct locations automatically
