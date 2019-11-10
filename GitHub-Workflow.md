@@ -30,3 +30,6 @@ There are 5 branches
  +   Develop branch 
  
  We won't use the release branch becuase our project is only temporary. 
+
+
+This repo was set up following this workflow https://skoch.github.io/Git-Workflow/
