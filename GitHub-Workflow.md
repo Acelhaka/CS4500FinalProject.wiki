@@ -12,7 +12,7 @@ A fork is a total copy of the main repo including each branch.
 Whoever owns the main repo needs to create a new empty repo so they can fork their own repo as described [here](https://www.tilcode.com/fork-your-own-repo-on-github/).
 
 
-WHen you want to make your changes final you need to merge your fork the main repo with a  [pull request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests).  Which can be done on github[Merging on github](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/merging-a-pull-request)
+When you want to make your changes final you need to merge your fork the main repo with a  [pull request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests).  Which can be done on github[Merging on github](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/merging-a-pull-request)
 
 ## Branches 
 We are using the GitFlow workflow described here
